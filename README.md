@@ -58,7 +58,7 @@ This project is part of a data analysis capstone based on BlinkIT grocery sales 
 
 ## 📂 Project Files
 
-- BlinkIT_Grocery_Analysis.sql — Main SQL script with queries
+- BlinkIT Sales Analysis SQL.sql — Main SQL script with queries
 - README.md — This file with context and explanation
 
 ---
